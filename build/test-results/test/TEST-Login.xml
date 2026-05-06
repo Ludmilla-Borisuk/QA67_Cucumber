@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="Login" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-06T17:19:58.820Z" hostname="BOOK-0KGP10V5EU" time="19.32">
+<testsuite name="Login" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-06T18:25:45.578Z" hostname="BOOK-0KGP10V5EU" time="18.878">
   <properties/>
-  <testcase name="Login with correct email and incorrect password #1" classname="Login" time="6.393"/>
-  <testcase name="Login with correct email and incorrect password #2" classname="Login" time="3.576"/>
-  <testcase name="Login with correct email and incorrect password #3" classname="Login" time="4.246"/>
-  <testcase name="Login with correct email and incorrect password #4" classname="Login" time="5.104"/>
+  <testcase name="Login with correct email and incorrect password #1" classname="Login" time="5.681"/>
+  <testcase name="Login with correct email and incorrect password #2" classname="Login" time="3.866"/>
+  <testcase name="Login with correct email and incorrect password #3" classname="Login" time="5.194"/>
+  <testcase name="Login with correct email and incorrect password #4" classname="Login" time="4.133"/>
   <system-out><![CDATA[
 @wrongPassword
 ?[1mScenario Outline:?[22m Login with correct email and incorrect password ?[90m# src/test/resources/features/login.feature:27?[39m
